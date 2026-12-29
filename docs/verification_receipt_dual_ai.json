@@ -1,0 +1,184 @@
+{
+  "project": "Atlas 3D v1.0",
+  "package": "com.achbj.atlas3d",
+  "avd": "Pico_Space_6_3",
+  "timestampUtc": "2026-12-29T11:31:05Z",
+  "checks": {
+    "spatialUiCompliance": {
+      "passed": true,
+      "hasPicoTheme": true,
+      "forbiddenMaterialHits": []
+    },
+    "emulatorStart": {
+      "passed": true,
+      "elapsedSec": 21.56,
+      "deviceId": "emulator-5554",
+      "bundleVersion": "6.3.1"
+    },
+    "runtimeHealth": {
+      "passed": true,
+      "targetType": "emulator",
+      "runtimePssKb": 632201
+    },
+    "recordStart": {
+      "passed": true,
+      "elapsedSec": 0.54,
+      "sessionId": "emu-2599ee65-1f33-41ab-adf1-468d9d1aba3d"
+    },
+    "jetEngineAssembled": {
+      "passed": true,
+      "facts": {
+        "provider": "Gemini 3.5 Flash-Lite (Live)",
+        "level": "University",
+        "selectedPart": "Annular Plasma Combustor 1,650 \u00b0C Annular Plasma Combustor 1,650 \u00b0C",
+        "liveAiBadge": false,
+        "quizScore": null,
+        "masteryPct": 14
+      },
+      "capture": {
+        "passed": true,
+        "elapsedSec": 1.98,
+        "path": "/Users/achbj/Work/Competition/PICO_Space_Program/atlas-3d-spatial/agent-harness/artifacts/jet_assembled.png",
+        "valid": true,
+        "width": 1920,
+        "height": 1080,
+        "bytes": 2256350
+      }
+    },
+    "jetExplodedAndLiveGemini": {
+      "passed": true,
+      "facts": {
+        "provider": "Gemini 3.5 Flash-Lite (Live)",
+        "level": "University",
+        "selectedPart": "Annular Plasma Combustor 1,650 \u00b0C Annular Plasma Combustor 1,650 \u00b0C",
+        "liveAiBadge": true,
+        "quizScore": null,
+        "masteryPct": 14
+      },
+      "capture": {
+        "passed": true,
+        "elapsedSec": 2.61,
+        "path": "/Users/achbj/Work/Competition/PICO_Space_Program/atlas-3d-spatial/agent-harness/artifacts/jet_exploded_gemini.png",
+        "valid": true,
+        "width": 1920,
+        "height": 1080,
+        "bytes": 2195705
+      }
+    },
+    "heartXRayAndLiveNvidiaNim": {
+      "passed": true,
+      "facts": {
+        "provider": "NVIDIA Nemotron-3.5 Super (Live)",
+        "level": "University",
+        "selectedPart": "Mitral & Aortic Valve Rings 100k Beats/Day Mitral & Aortic Valve Rings 100k Beats/Day",
+        "liveAiBadge": true,
+        "quizScore": null,
+        "masteryPct": 33
+      },
+      "capture": {
+        "passed": true,
+        "elapsedSec": 1.46,
+        "path": "/Users/achbj/Work/Competition/PICO_Space_Program/atlas-3d-spatial/agent-harness/artifacts/heart_xray_nvidia_nim.png",
+        "valid": true,
+        "width": 1920,
+        "height": 1080,
+        "bytes": 2272205
+      }
+    },
+    "liveSpatial3DQuiz": {
+      "passed": true,
+      "targetPartId": "heart_left_ventricle",
+      "facts": {
+        "provider": "Gemini 3.5 Flash-Lite (Live)",
+        "level": "University",
+        "selectedPart": "Left Ventricle (Systemic Pump) 70 mL Stroke Left Ventricle (Systemic Pump) 70 mL Stroke 3D SPATIAL QUIZ (Gemini 3.5 Flash-Lite (Live)) During a cardiac catheterization, a patient presents with systemic hypertension and severe myocardial hypertrophy caused by generating a peak systolic pressure of 120 mmHg against systemic resistance. Tap the thick-walled muscular chamber responsible for this high-pressure output. Correct! Left Ventricle (Systemic Pump): The left ventricle acts as the primary systemic pump, requiring massive myocardial thickness to generate the 120 mmHg pressure needed to drive blood through the entire body. Left Ventricle (Systemic Pump) GUIDE Thickest muscular heart chamber; pumps oxygen-rich blood through the aortic valve to the entire body. Failure / Clinical Case: Chronic hypertension causes left ventricular hypertrophy, stiffening filling during diastole. 3D Tip: Drag the Explode slider or toggle X-Ray Shell to inspect L. Ventricle in 3D space. 120 mmHg Systole Subsystem 70 mL Stroke Operating Spec",
+        "liveAiBadge": false,
+        "quizScore": "1/1",
+        "masteryPct": 33
+      },
+      "capture": {
+        "passed": true,
+        "elapsedSec": 1.5,
+        "path": "/Users/achbj/Work/Competition/PICO_Space_Program/atlas-3d-spatial/agent-harness/artifacts/heart_3d_quiz.png",
+        "valid": true,
+        "width": 1920,
+        "height": 1080,
+        "bytes": 2274236
+      }
+    },
+    "evMotorExploded": {
+      "passed": true,
+      "capture": {
+        "passed": true,
+        "elapsedSec": 1.48,
+        "path": "/Users/achbj/Work/Competition/PICO_Space_Program/atlas-3d-spatial/agent-harness/artifacts/ev_motor_exploded.png",
+        "valid": true,
+        "width": 1920,
+        "height": 1080,
+        "bytes": 2210725
+      }
+    },
+    "transformer3DAndPan": {
+      "passed": true,
+      "cameraSec": 9.34,
+      "capture": {
+        "passed": true,
+        "elapsedSec": 1.86,
+        "path": "/Users/achbj/Work/Competition/PICO_Space_Program/atlas-3d-spatial/agent-harness/artifacts/transformer_3d_ai.png",
+        "valid": true,
+        "width": 1920,
+        "height": 1080,
+        "bytes": 2224078
+      }
+    },
+    "recordStop": {
+      "passed": true,
+      "elapsedSec": 0.98,
+      "outPath": "/Users/achbj/Work/Competition/PICO_Space_Program/atlas-3d-spatial/agent-harness/artifacts/atlas_3d_raw.mp4",
+      "bytes": 80166995,
+      "duration": 152
+    },
+    "dualFrontierAiProof": {
+      "passed": true,
+      "liveGeminiVerified": true,
+      "liveNvidiaNimVerified": true,
+      "aiLogs": [
+        "I/AtlasAiTutor( 3344): NVIDIA NIM [nvidia/nemotron-3.5-super-vl-120b-a12b] HTTP 200 (824 chars)",
+        "I/AtlasAiTutor( 3344): Live NVIDIA Nemotron-3.5 Super explained human_heart/heart_valves (University): Mitral Valve Regurgitation",
+        "W/AtlasAiTutor( 3344): Gemini [gemini-3.5-flash-lite] try 1 HTTP 503: {",
+        "W/AtlasAiTutor( 3344):   \"error\": {",
+        "W/AtlasAiTutor( 3344):     \"code\": 503,",
+        "W/AtlasAiTutor( 3344):     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+        "I/AtlasAiTutor( 3344): Gemini [gemini-3.5-flash-lite] HTTP 200 (629 chars)",
+        "I/AtlasAiTutor( 3344): Live Gemini 3.5 Flash-Lite generated 3D quiz for human_heart -> target=heart_left_ventricle"
+      ]
+    },
+    "installAndLaunch": {
+      "passed": true,
+      "installSec": 0.59,
+      "launchSec": 1.08,
+      "inForeground": true,
+      "crashLines": [],
+      "atlasLogs": [
+        "I/AtlasAiTutor( 3344): NVIDIA NIM [nvidia/nemotron-3.5-super-vl-120b-a12b] HTTP 200 (824 chars)",
+        "I/AtlasAiTutor( 3344): Live NVIDIA Nemotron-3.5 Super explained human_heart/heart_valves (University): Mitral Valve Regurgitation",
+        "I/AtlasStage( 3344): Switched AI Tutor backend to Gemini 3.5 Flash-Lite",
+        "W/AtlasAiTutor( 3344): Gemini [gemini-3.5-flash-lite] try 1 HTTP 503: {",
+        "W/AtlasAiTutor( 3344):   \"error\": {",
+        "W/AtlasAiTutor( 3344):     \"code\": 503,",
+        "W/AtlasAiTutor( 3344):     \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+        "I/AtlasAiTutor( 3344): Gemini [gemini-3.5-flash-lite] HTTP 200 (629 chars)",
+        "I/AtlasAiTutor( 3344): Live Gemini 3.5 Flash-Lite generated 3D quiz for human_heart -> target=heart_left_ventricle",
+        "I/AtlasStage( 3344): Spatial Quiz tap=heart_left_ventricle -> CORRECT (score=1/1)",
+        "I/AtlasStage( 3344): Switched Atlas 3D module to EV Motor",
+        "I/AtlasStage( 3344): Loaded Atlas 3D module EV Motor: 5 interactive PBR parts",
+        "I/AtlasStage( 3344): Set exploded disassembly to 100%",
+        "I/AtlasStage( 3344): Switched Atlas 3D module to AI Transformer",
+        "I/AtlasStage( 3344): Loaded Atlas 3D module AI Transformer: 5 interactive PBR parts",
+        "I/AtlasStage( 3344): Set exploded disassembly to 100%"
+      ]
+    }
+  },
+  "passed": true,
+  "emulatorStopped": true
+}
